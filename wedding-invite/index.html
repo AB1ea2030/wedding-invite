@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>برقية دعوة</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- إدخال الاسم -->
+    <textarea
+      id="nameInput"
+      placeholder="اكتب الاسم هنا..."
+      oninput="updateName()"></textarea>
+
+    <!-- الدعوة -->
+    <section class="invite" id="invite">
+      <div class="name" id="nameText">فاتي و إبراهيم</div>
+    </section>
+
+    <!-- أزرار -->
+    <button class="btn gold" onclick="downloadImage()">تحميل صورة</button>
+    <button class="btn dark" onclick="downloadPDF()">تحميل PDF</button>
+
+  </main>
+
+  <!-- JS -->
+  <script src="assets/js/script.js"></script>
+
+</body>
+</html>
